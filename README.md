@@ -6,7 +6,7 @@
 <!-- Animated typing intro -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=1976D2&center=true&vCenter=true&width=600&lines=Computer+Science+Student;Java+%2B+MySQL+Enthusiast;Building+a+Bus+Tracking+System+%F0%9F%9A%8C;Always+Learning%2C+Always+Building" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=1976D2&center=true&vCenter=true&width=600&lines=Computer+Science+Student;Java+%2B+MySQL+Enthusiast;Building+Efficient%2C+Scalable+Apps;Always+Learning%2C+Always+Building" />
   </a>
 </p>
 
@@ -18,7 +18,7 @@
 
 ## 🧠 About Me
 
-I enjoy turning problems into working software. My interests lie in backend development with Java, database design, and building real-world applications that solve everyday problems — like tracking college buses in real time or managing student records efficiently.
+I enjoy turning problems into working software. My interests lie in backend development with Java, database design, and building real-world applications that solve everyday problems — like managing student records efficiently.
 
 ---
 
@@ -32,17 +32,12 @@ I enjoy turning problems into working software. My interests lie in backend deve
 
 ## 🚀 Projects
 
-### 🚌 Smart College Bus Tracking & Management System *(in progress)*
-A real-time bus tracking platform built for college campuses.
-- **Stack:** Node.js (Express), Socket.io, MongoDB, HTML/CSS/JavaScript
-- Live location updates using WebSockets for real-time tracking
-- REST APIs for route management with an admin dashboard
-- MongoDB schema designed for scalable route and trip data
-
 ### 📋 Student Management System
-A Python-based application for managing student records end-to-end.
-- Add, update, delete, and view student details
-- Applied OOP concepts, collections, and exception handling for data consistency
+A desktop-based application built with Core Java and Java Swing for managing student records end-to-end.
+- **Stack:** Java, Java Swing, OOP, File Handling
+- CRUD operations to add, update, delete, search, and sort student records with a user-friendly GUI
+- Applied OOP concepts (Inheritance & Polymorphism) and Collections (ArrayList) for data management
+- Persistent storage via file handling, with input validation and automatic grade calculation
 
 ---
 
@@ -50,12 +45,14 @@ A Python-based application for managing student records end-to-end.
 
 **AI/ML Intern** — Gateway Software Solutions *(Dec 2025 – Jan 2026)*
 - Learned AI/ML fundamentals and worked hands-on with various datasets
-- Explored practical AI implementation approaches
+- Explored practical AI implementation approaches across different datasets
 
 ---
 
 ## 📜 Certifications
-- Workshop on AI/ML
+
+- **Unlocking AI for Everyone** — Skill India Digital Hub × Microsoft (2026)
+  - Beginner-level certification on Artificial Intelligence and its real-world applications
 
 ---
 
